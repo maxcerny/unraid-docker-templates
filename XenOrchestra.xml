@@ -15,7 +15,6 @@ If you want to mount NFS shares for Remotes within docker, you need to enable pr
   <Category>Network:Management</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>
   <TemplateURL/>
-  <Icon>https://xen-orchestra.com/assets/logo.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
